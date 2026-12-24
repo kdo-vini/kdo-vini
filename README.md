@@ -1,16 +1,13 @@
-## Hi there 👋
+# Vinicius Garcia Nascimento
 
-<!--
-**kdo-vini/kdo-vini** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Developer and founder at Diagium, building SaaS, web experiences and applied AI.
 
-Here are some ideas to get you started:
+## ZeloPDV
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Cloud-based SaaS for small businesses to manage sales, cash flow and inventory. Built with SvelteKit, Supabase, Stripe and Node.js.
+
+## Selected work
+
+[OpenDoors](https://github.com/kdo-vini/opendoors) — an agency website with interactive animations.
+
+[Portfolio](https://portfolio-drab-two-83.vercel.app/) — more projects, including ZeloPDV and Midas AI.
