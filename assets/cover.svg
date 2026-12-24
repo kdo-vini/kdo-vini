@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="name description">
+  <title id="name">Vinicius Nascimento</title>
+  <desc id="description">Applied AI and product development. A blue ribbon winds around an eight-pointed star.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="1200" height="420" rx="26"/></clipPath>
+    <linearGradient id="ink" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#1342ed"/>
+      <stop offset=".52" stop-color="#254eff"/>
+      <stop offset="1" stop-color="#91b1ff"/>
+    </linearGradient>
+    <path id="loop" d="M-209 0 C-209 -134 -95 -105 20 -78 S206 -100 206 0 S130 158 0 99 S-209 134 -209 0Z"/>
+    <g id="petal">
+      <use href="#loop"/>
+      <use href="#loop" transform="rotate(4)"/>
+      <use href="#loop" transform="rotate(8)"/>
+      <use href="#loop" transform="rotate(12)"/>
+      <use href="#loop" transform="rotate(16)"/>
+    </g>
+    <g id="arc">
+      <use href="#petal"/>
+      <use href="#petal" transform="rotate(20)"/>
+      <use href="#petal" transform="rotate(40)"/>
+    </g>
+    <style>
+      .spin { animation: orbit 80s linear infinite }
+      @keyframes orbit { to { transform:rotate(360deg) } }
+      @media (prefers-reduced-motion:reduce) { .spin { animation:none } }
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="420" fill="#faf9f6"/>
+    <g transform="translate(937 210) rotate(-23) scale(1.23 .86)">
+      <g class="spin" fill="none" stroke="url(#ink)" stroke-width="1.25" opacity=".85">
+        <use href="#arc"/>
+        <use href="#arc" transform="rotate(60)"/>
+        <use href="#arc" transform="rotate(120)"/>
+        <use href="#arc" transform="rotate(180)"/>
+        <use href="#arc" transform="rotate(240)"/>
+        <use href="#arc" transform="rotate(300)"/>
+      </g>
+    </g>
+    <path d="M0 -46V46M-46 0H46M-33 -33L33 33M-33 33L33 -33" transform="translate(937 210) rotate(12)" stroke="#244eff" stroke-width="13"/>
+    <g font-family="Helvetica Neue,Arial,sans-serif">
+      <circle cx="66" cy="59" r="7" fill="#244eff"/>
+      <text x="89" y="66" fill="#2248d3" font-family="Menlo,Consolas,monospace" font-size="21" font-weight="bold" letter-spacing="1.3">APPLIED AI &amp; PRODUCT DEVELOPMENT</text>
+      <text x="51" y="186" font-size="138" font-weight="bold" letter-spacing="-10" fill="#141518">Vinicius</text>
+      <text x="52" y="296" font-family="Times New Roman,Times,serif" font-size="138" letter-spacing="-8" font-style="italic" fill="#141518">Nascimento<tspan fill="#244eff">.</tspan></text>
+      <rect x="58" y="332" width="270" height="56" rx="28" fill="#244eff"/>
+      <text x="85" y="369" font-size="25" font-weight="bold" fill="#fff">View portfolio</text>
+      <path d="M279 369l18 -18m-17 0h17v17" stroke="white" fill="none" stroke-width="3.1"/>
+    </g>
+  </g>
+</svg>
