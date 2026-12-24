@@ -16,7 +16,6 @@ I investigate escalated payments and payouts. To help the support team work thro
 
 | Project | What I built |
 | :--- | :--- |
-| [Midas AI](https://github.com/kdo-vini/midasAI) | A personal finance assistant powered by AI. |
 | [OpenDoors](https://github.com/kdo-vini/opendoors) | An agency website with scroll-driven animations. |
 | [Portfolio](https://github.com/kdo-vini/portfolio) | My bilingual site with a canvas animation and interactive product gallery. |
 
