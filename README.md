@@ -1,13 +1,24 @@
-# Vinicius Garcia Nascimento
+![Vinicius Nascimento](https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=210&section=header&text=Vinicius%20Nascimento&fontSize=54&fontColor=ffffff&fontAlignY=40)
 
-Developer and founder at Diagium, building SaaS, web experiences and applied AI.
+**Developer & Founder at Diagium**  
+SaaS · Applied AI · Web experiences
 
-## ZeloPDV
+[![Explore portfolio](https://img.shields.io/badge/EXPLORE_PORTFOLIO-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-drab-two-83.vercel.app/)
 
-Cloud-based SaaS for small businesses to manage sales, cash flow and inventory. Built with SvelteKit, Supabase, Stripe and Node.js.
+---
 
-## Selected work
+### 01 / Building
 
-[OpenDoors](https://github.com/kdo-vini/opendoors) — an agency website with interactive animations.
+**[Diagium](https://diagium.com)** — Custom systems, integrations, automation and AI for clinics.
 
-[Portfolio](https://portfolio-drab-two-83.vercel.app/) — more projects, including ZeloPDV and Midas AI.
+**[ZeloPDV](https://zelopdv.com.br)** — Point-of-sale SaaS for bars, restaurants and delivery, with offline sales.
+
+`SvelteKit` · `Supabase` · `Stripe` · `Node.js`
+
+### 02 / Selected work
+
+| [Midas AI](https://github.com/kdo-vini/midasAI) | [OpenDoors](https://github.com/kdo-vini/opendoors) |
+| :--- | :--- |
+| AI-powered personal finance assistant. | Agency website with interactive scroll animations. |
+
+[More projects in my portfolio →](https://portfolio-drab-two-83.vercel.app/)
